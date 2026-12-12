@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول - منصة الدكتور يحيى محمود</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container auth-box">
+    <div class="card" style="text-align: center;">
+      <div class="logo-avatar" style="margin: 0 auto 16px; width: 64px; height: 64px; font-size: 2rem;">ي</div>
+      <h2 style="margin-bottom: 8px;">تسجيل الدخول</h2>
+      <p style="color: var(--text-muted); margin-bottom: 24px;">أهلاً بك مجدداً في منصة الدكتور يحيى محمود</p>
+
+      <div id="error-msg" style="display: none; background: #fee2e2; color: #991b1b; padding: 12px; border-radius: 8px; margin-bottom: 16px; font-size: 0.9rem;"></div>
+
+      <form id="login-form">
+        <div class="form-group" style="text-align: right;">
+          <label>رقم الموبايل</label>
+          <input type="text" id="phone" class="form-control" placeholder="أدخل رقم الموبايل" required>
+        </div>
+        <div class="form-group" style="text-align: right;">
+          <label>كلمة المرور</label>
+          <input type="password" id="password" class="form-control" placeholder="أدخل كلمة المرور" required>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; margin-top: 12px;">تسجيل الدخول</button>
+      </form>
+
+      <div style="margin-top: 20px; font-size: 0.9rem;">
+        ليس لديك حساب؟ <a href="signup.html" style="color: var(--primary-green); font-weight: 700;">إنشاء حساب جديد</a>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

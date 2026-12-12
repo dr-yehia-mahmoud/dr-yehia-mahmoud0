@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>خطة المراجعة - منصة الدكتور يحيى محمود</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="top-banner">
+  ما تنساش يا إبراهيم: سورة الكهف والصلاة على النبي ﷺ
+</div>
+<header class="main-header">
+  <div class="logo-area">
+    <div class="logo-avatar">ي</div>
+    <div class="header-title">
+      <h1>منصة الدكتور يحيى محمود</h1>
+      <p style="font-size: 0.85rem; opacity: 0.9;">بوابتك للنجاح والتفوق في الثانوية العامة</p>
+    </div>
+  </div>
+  <div class="prayer-badge">
+    الصلاة القادمة: الظهر (12:15 م)
+  </div>
+</header>
+<nav class="nav-bar">
+  <a href="dashboard.html" class="nav-item">الرئيسية</a>
+  <a href="timer.html" class="nav-item">المؤقت والتركيز</a>
+  <a href="athkar.html" class="nav-item">الأذكار والتحصين</a>
+  <a href="wird.html" class="nav-item">الورد اليومي</a>
+  <a href="rooms.html" class="nav-item">غرف التركيز الـ 15</a>
+  <a href="profile.html" class="nav-item">ملفي الشخصي</a>
+  <a href="schedule.html" class="nav-item">جدولي</a>
+  <a href="backlog.html" class="nav-item">المتراكم</a>
+  <a href="revision.html" class="nav-item">خطة المراجعة</a>
+  <a href="community.html" class="nav-item">المجتمع والدعم</a>
+  <a href="ranking.html" class="nav-item">ترتيب المتفوقين</a>
+  <a href="admin.html" class="nav-item">لوحة التحكم</a>
+</nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>خطة المراجعة النهائية وجدول الامتحانات</h2>
+      <p style="color: var(--text-muted); margin-bottom: 16px;">اضبط خطتك وميعاد أول امتحان وعدد ساعات المذاكرة اليومية</p>
+
+      <form onsubmit="event.preventDefault(); alert('تم حفظ خطة المراجعة بنجاح!');">
+        <div class="form-group">
+          <label>ميعاد أول امتحان</label>
+          <input type="date" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>المادة المراد مراجعتها</label>
+          <input type="text" class="form-control" placeholder="اكتب اسم المادة..." required>
+        </div>
+        <div class="form-group">
+          <label>عدد ساعات المذاكرة اليومية</label>
+          <input type="number" class="form-control" value="6" required>
+        </div>
+        <button type="submit" class="btn">حفظ خطة المراجعة</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

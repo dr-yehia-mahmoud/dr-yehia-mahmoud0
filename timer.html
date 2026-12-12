@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المؤقت والتركيز - منصة الدكتور يحيى محمود</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="top-banner">
+  ما تنساش يا إبراهيم: سورة الكهف والصلاة على النبي ﷺ
+</div>
+<header class="main-header">
+  <div class="logo-area">
+    <div class="logo-avatar">ي</div>
+    <div class="header-title">
+      <h1>منصة الدكتور يحيى محمود</h1>
+      <p style="font-size: 0.85rem; opacity: 0.9;">بوابتك للنجاح والتفوق في الثانوية العامة</p>
+    </div>
+  </div>
+  <div class="prayer-badge">
+    الصلاة القادمة: الظهر (12:15 م)
+  </div>
+</header>
+<nav class="nav-bar">
+  <a href="dashboard.html" class="nav-item">الرئيسية</a>
+  <a href="timer.html" class="nav-item">المؤقت والتركيز</a>
+  <a href="athkar.html" class="nav-item">الأذكار والتحصين</a>
+  <a href="wird.html" class="nav-item">الورد اليومي</a>
+  <a href="rooms.html" class="nav-item">غرف التركيز الـ 15</a>
+  <a href="profile.html" class="nav-item">ملفي الشخصي</a>
+  <a href="schedule.html" class="nav-item">جدولي</a>
+  <a href="backlog.html" class="nav-item">المتراكم</a>
+  <a href="revision.html" class="nav-item">خطة المراجعة</a>
+  <a href="community.html" class="nav-item">المجتمع والدعم</a>
+  <a href="ranking.html" class="nav-item">ترتيب المتفوقين</a>
+  <a href="admin.html" class="nav-item">لوحة التحكم</a>
+</nav>
+
+  <div class="container">
+    <div class="card" style="text-align: center;">
+      <h2>مؤقت التركيز والبومودورو</h2>
+      <p style="color: var(--text-muted);">مربوط بمواقيت الصلاة ومذاكرتك بين الصلوات</p>
+
+      <div class="timer-display" id="timer">25:00</div>
+
+      <div style="display: flex; justify-content: center; gap: 12px; margin-bottom: 24px;">
+        <button class="btn" onclick="alert('تم بدء المؤقت!')">بدء جلسة التركيز</button>
+        <button class="btn btn-secondary" onclick="alert('تم إيقاف المؤقت مؤقتاً')">إيقاف مؤقت</button>
+      </div>
+
+      <div style="display: flex; justify-content: center; gap: 16px; margin-top: 16px;">
+        <div style="background: #eff6ff; color: #1e40af; padding: 10px 20px; border-radius: 8px; font-weight: 700;">فترة التركيز: 25 دقيقة</div>
+        <div style="background: #f0fdf4; color: #166534; padding: 10px 20px; border-radius: 8px; font-weight: 700;">الراحة القصيرة: 5 دقائق</div>
+        <div style="background: #fef3c7; color: #92400e; padding: 10px 20px; border-radius: 8px; font-weight: 700;">الراحة الطويلة: 15 دقيقة</div>
+      </div>
+    </div>
+
+    <div class="grid-cols-3">
+      <div class="card">
+        <h3>مذاكرتك بين الصلوات</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">الهدف الحالي: إنجاز جلسة مذاكرة كاملة قبل صلاة الظهر</p>
+      </div>
+      <div class="card">
+        <h3>صوت الخلفية الهادئة</h3>
+        <select class="form-control" style="margin-top: 8px;">
+          <option>بدون صوت (هدوء تام)</option>
+          <option>صوت تساقط المطر</option>
+          <option>ضوضاء بيضاء هادئة</option>
+        </select>
+      </div>
+      <div class="card">
+        <h3>وهتذاكر إيه في الجلسة دي؟</h3>
+        <input type="text" class="form-control" placeholder="اكتب اسم الدرس هنا..." style="margin-top: 8px;">
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

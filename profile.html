@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>ملفي الشخصي - منصة الدكتور يحيى محمود</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="top-banner">
+  ما تنساش يا إبراهيم: سورة الكهف والصلاة على النبي ﷺ
+</div>
+<header class="main-header">
+  <div class="logo-area">
+    <div class="logo-avatar">ي</div>
+    <div class="header-title">
+      <h1>منصة الدكتور يحيى محمود</h1>
+      <p style="font-size: 0.85rem; opacity: 0.9;">بوابتك للنجاح والتفوق في الثانوية العامة</p>
+    </div>
+  </div>
+  <div class="prayer-badge">
+    الصلاة القادمة: الظهر (12:15 م)
+  </div>
+</header>
+<nav class="nav-bar">
+  <a href="dashboard.html" class="nav-item">الرئيسية</a>
+  <a href="timer.html" class="nav-item">المؤقت والتركيز</a>
+  <a href="athkar.html" class="nav-item">الأذكار والتحصين</a>
+  <a href="wird.html" class="nav-item">الورد اليومي</a>
+  <a href="rooms.html" class="nav-item">غرف التركيز الـ 15</a>
+  <a href="profile.html" class="nav-item">ملفي الشخصي</a>
+  <a href="schedule.html" class="nav-item">جدولي</a>
+  <a href="backlog.html" class="nav-item">المتراكم</a>
+  <a href="revision.html" class="nav-item">خطة المراجعة</a>
+  <a href="community.html" class="nav-item">المجتمع والدعم</a>
+  <a href="ranking.html" class="nav-item">ترتيب المتفوقين</a>
+  <a href="admin.html" class="nav-item">لوحة التحكم</a>
+</nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>ملفي الشخصي وإحصائيات المذاكرة</h2>
+      <p style="color: var(--text-muted);">متابعة وتقويم الأداء وتخصيص مظهر المنصة</p>
+
+      <div class="grid-cols-3" style="margin-top: 20px;">
+        <div style="background: #eff6ff; padding: 20px; border-radius: 12px; text-align: center;">
+          <h3 style="font-size: 2rem; color: #1e40af;">42 ساعة</h3>
+          <p style="font-weight: 600;">إجمالي ساعات المذاكرة</p>
+        </div>
+        <div style="background: #f0fdf4; padding: 20px; border-radius: 12px; text-align: center;">
+          <h3 style="font-size: 2rem; color: #166534;">14 ساعة</h3>
+          <p style="font-weight: 600;">المذاكرة في آخر 7 أيام</p>
+        </div>
+        <div style="background: #fef3c7; padding: 20px; border-radius: 12px; text-align: center;">
+          <h3 style="font-size: 2rem; color: #92400e;">95%</h3>
+          <p style="font-weight: 600;">معدل الالتزام والأنشطة</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>تخصيص شكل ومظهر المنصة (الثيم)</h3>
+      <div style="display: flex; gap: 12px; margin-top: 12px;">
+        <button class="btn" onclick="setTheme('default')">المظهر الأخضر الملكي</button>
+        <button class="btn" style="background: #0d9488;" onclick="setTheme('emerald')">المظهر الزمردي</button>
+        <button class="btn" style="background: #1f2937;" onclick="setTheme('dark')">المظهر الليلي الداكن</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

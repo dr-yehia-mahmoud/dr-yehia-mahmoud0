@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إنشاء حساب جديد - منصة الدكتور يحيى محمود</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container auth-box">
+    <div class="card" style="text-align: center;">
+      <div class="logo-avatar" style="margin: 0 auto 16px; width: 64px; height: 64px; font-size: 2rem;">ي</div>
+      <h2 style="margin-bottom: 8px;">إنشاء حساب طالب جديد</h2>
+      <p style="color: var(--text-muted); margin-bottom: 24px;">قم بتعبئة البيانات للانضمام إلى طلاب الدكتور يحيى محمود</p>
+
+      <form id="signup-form">
+        <div class="form-group" style="text-align: right;">
+          <label>الاسم بالكامل</label>
+          <input type="text" id="name" class="form-control" placeholder="أدخل اسمك الثلاثي" required>
+        </div>
+        <div class="form-group" style="text-align: right;">
+          <label>رقم الموبايل</label>
+          <input type="text" id="phone" class="form-control" placeholder="أدخل رقم الموبايل" required>
+        </div>
+        <div class="form-group" style="text-align: right;">
+          <label>المرحلة الدراسية</label>
+          <select id="grade" class="form-control">
+            <option value="الصف الثالث الثانوي">الصف الثالث الثانوي</option>
+            <option value="الصف الثاني الثانوي">الصف الثاني الثانوي</option>
+            <option value="الصف الأول الثانوي">الصف الأول الثانوي</option>
+          </select>
+        </div>
+        <div class="form-group" style="text-align: right;">
+          <label>كلمة المرور</label>
+          <input type="password" id="password" class="form-control" placeholder="أدخل كلمة مرور قوية" required>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; margin-top: 12px;">إنشاء الحساب الان</button>
+      </form>
+
+      <div style="margin-top: 20px; font-size: 0.9rem;">
+        لديك حساب بالفعل؟ <a href="index.html" style="color: var(--primary-green); font-weight: 700;">تسجيل الدخول</a>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
